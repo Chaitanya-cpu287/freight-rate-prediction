@@ -1,0 +1,101 @@
+{
+  "train_shape": [
+    48000,
+    19
+  ],
+  "val_shape": [
+    12000,
+    17
+  ],
+  "dec_shape": [
+    31,
+    7
+  ],
+  "train_missing": {
+    "load_id": 0,
+    "pickup": 0,
+    "delivery": 0,
+    "pickup_lat": 0,
+    "pickup_lon": 0,
+    "delivery_lat": 0,
+    "delivery_lon": 0,
+    "distance": 0,
+    "equipment": 0,
+    "weight": 300,
+    "date": 0,
+    "market_index": 374,
+    "quote_signal": 0,
+    "posted_rate": 0,
+    "abs_weight": 300,
+    "rpm": 0,
+    "haversine": 0,
+    "dist_ratio": 0,
+    "ym": 0
+  },
+  "val_missing": {
+    "load_id": 0,
+    "pickup": 0,
+    "delivery": 0,
+    "pickup_lat": 0,
+    "pickup_lon": 0,
+    "delivery_lat": 0,
+    "delivery_lon": 0,
+    "distance": 0,
+    "equipment": 0,
+    "weight": 165,
+    "date": 0,
+    "market_index": 249,
+    "quote_signal": 0,
+    "abs_weight": 165,
+    "haversine": 0,
+    "dist_ratio": 0,
+    "ym": 0
+  },
+  "train_neg_weights": 292,
+  "val_neg_weights": 145,
+  "train_unique_cities": 64,
+  "val_unique_cities": 72,
+  "unseen_cities_in_val": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "unseen_routes_in_val": 736,
+  "val_rows_on_unseen_routes": 1461,
+  "normal_rpm_count": 47323,
+  "low_rpm_outliers_lt_1_2": 335,
+  "high_rpm_outliers_gt_3_6": 340,
+  "posted_rate_stats": {
+    "mean": 2373.9806822916667,
+    "median": 2030.76,
+    "std": 1486.4932447622946,
+    "min": 57.22,
+    "max": 25533.0,
+    "skew": 1.9023948792201801
+  },
+  "rpm_stats": {
+    "mean": 2.21534716750207,
+    "median": 2.1453480823707856,
+    "std": 0.5838870842426047,
+    "min": 0.33370919413341743,
+    "max": 14.125293930727675
+  },
+  "distance_haversine_corr": 0.9995349596237089,
+  "quote_signal_monthly_corr": {
+    "2025-01": 0.9962,
+    "2025-02": 0.9961,
+    "2025-03": 0.9967,
+    "2025-04": -0.9932,
+    "2025-05": -0.9938,
+    "2025-06": 0.997,
+    "2025-07": -0.9937,
+    "2025-08": -0.0204,
+    "2025-09": 0.9969,
+    "2025-10": -0.9938
+  }
+}

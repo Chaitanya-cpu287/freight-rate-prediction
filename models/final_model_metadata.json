@@ -1,0 +1,57 @@
+{
+  "model_class": "HybridTrendGBDT",
+  "backend": "lgbm",
+  "lgb_params": {
+    "objective": "regression_l1",
+    "n_estimators": 600,
+    "learning_rate": 0.04,
+    "num_leaves": 63,
+    "min_child_samples": 30,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.5,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "verbose": -1,
+    "n_jobs": 4
+  },
+  "training_rows": 48000,
+  "linear_features": [
+    "market_index_clean",
+    "t_scaled",
+    "inv_dist_scaled",
+    "log_dist",
+    "weight_10k",
+    "is_reefer",
+    "is_flatbed"
+  ],
+  "tree_features": [
+    "distance",
+    "inv_dist",
+    "log_dist",
+    "eq_code",
+    "abs_weight",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "dlat",
+    "dlon",
+    "market_index_clean"
+  ],
+  "linear_intercept": 2.8078206194893203,
+  "linear_coefficients": {
+    "market_index_clean": 0.3028840302473125,
+    "t_scaled": 0.04208071620812319,
+    "inv_dist_scaled": 0.5071113656491313,
+    "log_dist": -0.20185209142284125,
+    "weight_10k": 0.060410191729482594,
+    "is_reefer": 0.24938846643347798,
+    "is_flatbed": 0.157498558290062
+  },
+  "excluded_features": [
+    "load_id",
+    "quote_signal"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "model_path": "models\\final_hybrid_lgbm.joblib",
+  "validation_predictions_path": "validation_predictions.csv",
+  "validation_rows": 12000,
+  "validation_summary": {
+    "min": 208.2,
+    "median": 2062.365,
+    "mean": 2385.336925833333,
+    "max": 6902.76
+  },
+  "december_predictions_path": "data/december_chart_inputs.csv",
+  "december_rows": 31,
+  "december_summary": {
+    "min": 826.33,
+    "median": 839.94,
+    "mean": 839.6461290322579,
+    "max": 853.8
+  }
+}
